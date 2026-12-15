@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品详情 · 快上山</title>
+  <meta name="description" content="快上山的作品详情：叫号通、地震速报助手、秒查IP地址助手，以及充电运营平台、陪诊服务平台两个落地项目。">
+  <meta name="theme-color" content="#060910">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/detail.css">
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="detail-body">
+
+  <!-- ======================= 顶部导航 ======================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="快上山 首页">
+        <img class="brand-logo" src="assets/img/favicon.svg" alt="" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">快上山</span>
+          <span class="brand-sub">终南山程序猿 · 工具作品</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="index.html#products">产品矩阵</a>
+        <a href="index.html#principles">设计原则</a>
+        <a href="index.html#about">关于</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-mail" href="index.html#wechat">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.6h12v7.2H7.4L4.4 13.2v-2.4H2z"/></svg>
+          <span>联系我</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 详情内容由 assets/js/main.js 根据 ?id= 渲染 -->
+  <main id="product-detail" class="detail-page"></main>
+
+  <!-- ======================= 页脚 ======================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="返回首页">
+            <img class="brand-logo" src="assets/img/favicon.svg" alt="" width="38" height="38">
+            <span class="brand-text">
+              <span class="brand-name">快上山</span>
+              <span class="brand-sub">终南山程序猿 · 工具作品</span>
+            </span>
+          </a>
+          <p>快上山是终南山程序猿的个人工具站，记录并展示独立开发者制作的实用工具作品。把日常的小麻烦，做成顺手的工具。</p>
+        </div>
+        <div class="footer-col">
+          <h4>产品</h4>
+          <ul>
+            <li><a href="product.html?id=jiaohao">叫号通</a></li>
+            <li><a href="product.html?id=dizhen">地震速报助手</a></li>
+            <li><a href="product.html?id=miaocha">秒查IP地址助手</a></li>
+            <li><a href="product.html?id=charger">充电运营平台 <span class="soon">客户案例</span></a></li>
+            <li><a href="product.html?id=peizhen">陪诊服务平台 <span class="soon">项目案例</span></a></li>
+            <li><a href="index.html#products">更多作品 · 持续更新</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>站点</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="index.html#products">产品矩阵</a></li>
+            <li><a href="index.html#principles">设计原则</a></li>
+            <li><a href="index.html#about">关于</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul>
+            <li><a href="index.html#wechat">微信 · 扫码添加</a></li>
+            <li><a href="index.html#mp">公众号 · 西安码匠</a></li>
+            <li><a href="mailto:1215402223@qq.com">1215402223@qq.com</a></li>
+            <li><a href="mailto:1215402223@qq.com">反馈与建议</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 快上山 · 终南山程序猿 · 本站为个人非经营性作品展示站点</span>
+        <span class="footer-beian-wrap">
+          <span>网站备案：</span><a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">陕ICP备2023008036号-1</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================= 微信二维码放大层 ======================= -->
+  <div class="qr-lightbox" id="qr-lightbox" hidden>
+    <div class="qr-lightbox-inner" role="dialog" aria-modal="true" aria-label="微信二维码">
+      <button class="qr-lightbox-close" type="button" data-qr-close aria-label="关闭二维码">×</button>
+      <img src="assets/img/wechat-qr.jpg" alt="微信二维码" width="380" height="380">
+      <p data-qr-caption>微信扫一扫添加好友 · 点击空白处或 Esc 关闭</p>
+    </div>
+  </div>
+
+</body>
+</html>
