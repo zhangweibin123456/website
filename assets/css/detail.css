@@ -100,6 +100,13 @@
   gap: 14px;
   margin-top: 34px;
 }
+.detail-download-note {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  color: var(--text-3);
+  letter-spacing: 0.01em;
+}
+.detail-qr-card { margin: 0 0 28px; }
 
 /* 右侧信息卡 */
 .detail-meta-card {
