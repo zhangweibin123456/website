@@ -226,6 +226,35 @@
     var ctaDesc = p.status === 'delivered'
       ? '扫码加微信，或写信告诉我你的业务场景和想法，也欢迎交流定制方案。'
       : '扫码加微信，或写信告诉我你的使用场景和想法，我会认真阅读每一条反馈。';
+    var hasDownload = !!(p.download && p.download.url);
+    var downloadBtn = hasDownload
+      ? '<a class="btn btn-accent" href="' + esc(p.download.url) + '" download>' + esc(p.download.label || '下载安装包') +
+        '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>' +
+        '</a>'
+      : '';
+    var downloadNote = hasDownload && p.download.note
+      ? '<p class="detail-download-note">' + esc(p.download.note) + '</p>'
+      : '';
+    var miniQr = '';
+    if (p.miniProgram && p.miniProgram.url) {
+      var mp = p.miniProgram;
+      var mpAlt = p.name + ' 小程序码';
+      var mpCap = mp.caption || ('微信扫一扫打开「' + p.name + '」小程序 · 点击空白处或 Esc 关闭');
+      miniQr =
+        '<div class="wechat-card detail-qr-card reveal">' +
+          '<button class="wechat-qr" type="button" data-qr-zoom data-qr-src="' + esc(mp.url) + '" data-qr-alt="' + esc(mpAlt) + '" data-qr-caption="' + esc(mpCap) + '" aria-label="查看' + esc(mpAlt) + '大图">' +
+            '<img src="' + esc(mp.url) + '" alt="' + esc(mpAlt) + '" width="158" height="158" loading="lazy">' +
+          '</button>' +
+          '<div class="wechat-copy">' +
+            '<span class="eyebrow">MINI PROGRAM · 微信小程序</span>' +
+            '<h3>' + esc(mp.title || ('扫码打开「' + p.name + '」小程序')) + '</h3>' +
+            (mp.desc ? '<p>' + esc(mp.desc) + '</p>' : '') +
+          '</div>' +
+          '<div class="wechat-actions">' +
+            '<button class="btn btn-primary" type="button" data-qr-zoom data-qr-src="' + esc(mp.url) + '" data-qr-alt="' + esc(mpAlt) + '" data-qr-caption="' + esc(mpCap) + '">放大二维码</button>' +
+          '</div>' +
+        '</div>';
+    }
 
     return '' +
       '<section class="detail-hero">' +
@@ -247,11 +276,13 @@
               '<p class="detail-summary">' + esc(p.summary) + '</p>' +
               '<div class="product-tags">' + platformPills + '</div>' +
               '<div class="detail-actions">' +
-                '<a class="btn btn-accent" href="#gallery">' + esc(galleryCta) +
+                downloadBtn +
+                '<a class="btn ' + (hasDownload ? 'btn-ghost' : 'btn-accent') + '" href="#gallery">' + esc(galleryCta) +
                   '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>' +
                 '</a>' +
                 '<a class="btn btn-ghost" href="index.html#products">返回产品矩阵</a>' +
               '</div>' +
+              downloadNote +
             '</div>' +
             '<aside class="detail-meta-card reveal" style="--delay:120ms">' +
               '<h2>产品信息</h2>' +
@@ -297,6 +328,7 @@
               '<p>' + esc(p.note) + '</p>' +
             '</div>' +
           '</div>' +
+          miniQr +
           '<div class="detail-cta reveal">' +
             '<div>' +
               '<h3>' + ctaTitle + '</h3>' +

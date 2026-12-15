@@ -27,9 +27,14 @@ window.SITE_PRODUCTS = [
     accentRgb: '245, 138, 75',
     icon: 'assets/img/jiaohao-icon.png',
     summary: '扫码点单、口味备注、小票打印、语音叫号、经营统计，数据只存本机。适合小吃店、面馆、奶茶店、理发店、维修店等需要排队叫号的小店。',
-    platforms: ['HarmonyOS 应用', '原生应用'],
+    platforms: ['HarmonyOS 应用', 'Android 应用', '原生应用'],
+    download: {
+      url: 'download/jiaohaotong-1.0.0.apk',
+      label: '下载安卓版 APK',
+      note: 'Android 5.0 及以上 · v1.0.0 · 约 10.5 MB'
+    },
     meta: [
-      { k: '产品形态', v: '原生应用' },
+      { k: '产品形态', v: '原生应用 · HarmonyOS / Android' },
       { k: '适用范围', v: '多行业通用叫号 · 点单收银' },
       { k: '数据策略', v: '只存本机，不上传不同步' },
       { k: '价格与广告', v: '免费 · 无广告 · 不限单量' }
@@ -86,6 +91,12 @@ window.SITE_PRODUCTS = [
     icon: 'assets/img/dizhen-icon.png',
     summary: '把中国地震台网的公开速报做成一块随时能看的监测屏：最近发生的地震、震级多大、震中在哪，打开就是一屏清清楚楚的数据。',
     platforms: ['HarmonyOS 应用', '微信小程序 · 地震安心助手'],
+    miniProgram: {
+      url: 'assets/img/dizhen-mp-qr.jpg',
+      title: '扫码打开「地震安心助手」小程序',
+      desc: '微信扫一扫直接进入小程序：中国地震台网公开速报实时浏览，震级、震中位置、震中地图与地震科普一屏看清。',
+      caption: '微信扫一扫打开「地震安心助手」· 点击空白处或 Esc 关闭'
+    },
     meta: [
       { k: '产品形态', v: '原生应用 · 微信小程序' },
       { k: '数据来源', v: '中国地震台网公开速报' },
@@ -144,6 +155,12 @@ window.SITE_PRODUCTS = [
     icon: 'assets/img/ip-icon.svg',
     summary: '输入 IP 或一键查询本机出口，秒级查看归属地、区县与经纬度。深色网络情报终端风格，支持 IPv4 / IPv6 与本地历史记录。',
     platforms: ['微信小程序'],
+    miniProgram: {
+      url: 'assets/img/ip-mp-qr.jpg',
+      title: '扫码打开「秒查IP地址助手」小程序',
+      desc: '微信扫一扫直接进入小程序：查本机公网出口 IP，支持 IPv4 / IPv6，归属地、省市区与经纬度一屏看清。',
+      caption: '微信扫一扫打开「秒查IP地址助手」· 点击空白处或 Esc 关闭'
+    },
     meta: [
       { k: '产品形态', v: '微信小程序' },
       { k: '支持协议', v: 'IPv4 · IPv6' },
