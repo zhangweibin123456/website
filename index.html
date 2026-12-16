@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="点滴美食——个人家常美食学习笔记，记录简单家常菜做法与下厨心得。">
+  <title>点滴美食</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      color: #3a2f28;
+      background: #faf6f1;
+      line-height: 1.7;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid #eee2d6;
+    }
+    .nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .logo { font-size: 22px; font-weight: 700; color: #c05a2e; }
+    .nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .nav-links a { color: #6b5a4d; text-decoration: none; font-size: 15px; }
+    .nav-links a:hover { color: #c05a2e; }
+
+    .hero {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 56px 20px 32px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 30px; margin-bottom: 14px; }
+    .hero p { color: #7a6a5d; font-size: 16px; max-width: 620px; margin: 0 auto; }
+
+    main { max-width: 960px; margin: 0 auto; padding: 20px; }
+    section { margin-bottom: 40px; }
+    h2 { font-size: 20px; margin-bottom: 18px; color: #4a3a30; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #eee2d6;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: #c05a2e; }
+    .card .meta { font-size: 13px; color: #9a8a7d; margin-bottom: 10px; }
+    .card p { font-size: 14px; color: #5c4f45; }
+
+    .about {
+      background: #fff;
+      border: 1px solid #eee2d6;
+      border-radius: 12px;
+      padding: 24px;
+      font-size: 15px;
+      color: #5c4f45;
+    }
+    .about p + p { margin-top: 10px; }
+
+    footer {
+      border-top: 1px solid #eee2d6;
+      margin-top: 30px;
+      padding: 22px 20px;
+      text-align: center;
+      font-size: 13px;
+      color: #9a8a7d;
+    }
+    footer a { color: #9a8a7d; text-decoration: none; }
+    footer a:hover { color: #c05a2e; }
+    .icp { margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <span class="logo">点滴美食</span>
+      <nav class="nav-links">
+        <a href="#notes">家常笔记</a>
+        <a href="#about">关于本站</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>点滴美食，记录日常下厨</h1>
+    <p>本站为个人家常美食学习记录，分享简单家常菜的做法、食材搭配与日常下厨心得，不涉及商品销售与商业经营。</p>
+  </section>
+
+  <main>
+    <section id="notes">
+      <h2>家常笔记</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>番茄炒蛋</h3>
+          <div class="meta">快手家常菜</div>
+          <p>番茄切块，鸡蛋打散炒熟盛出；底油下番茄炒出汤汁，再倒入鸡蛋翻炒，加盐和少许糖调味即可。</p>
+        </div>
+        <div class="card">
+          <h3>凉拌黄瓜</h3>
+          <div class="meta">清爽小菜</div>
+          <p>黄瓜拍碎切段，加盐腌制片刻，沥干水分，加入蒜末、生抽、醋和香油拌匀，静置入味后食用。</p>
+        </div>
+        <div class="card">
+          <h3>蒜蓉青菜</h3>
+          <div class="meta">家常素菜</div>
+          <p>青菜洗净沥干，热油下蒜末炒香，放入青菜大火快炒，断生后加盐调味，保持色泽翠绿。</p>
+        </div>
+        <div class="card">
+          <h3>小米粥</h3>
+          <div class="meta">主食早餐</div>
+          <p>小米淘洗后加水，大火煮开转小火慢熬，期间搅拌几次，煮至米稠粥糯，搭配小菜食用。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>关于本站</h2>
+      <div class="about">
+        <p>点滴美食是一个个人学习用途的美食记录站点，主要整理自己平时下厨的菜谱、食材用量和简单心得，方便日后翻看参考。</p>
+        <p>本站内容均为日常家庭饮食记录，不提供在线购买、支付或预约等服务；文中菜品为个人做法记录，具体口味可按自己喜好调整。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 点滴美食</div>
+    <div class="icp">
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2023008036号-1</a>
+    </div>
+  </footer>
+</body>
+</html>
